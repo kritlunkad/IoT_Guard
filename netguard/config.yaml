@@ -1,0 +1,25 @@
+# NetGuard Configuration
+# Layer 2 - Network Enforcement Policy
+
+# Devices to monitor (source IPs)
+allowed_devices:
+  - 192.168.1.20
+  - 192.168.1.21
+
+# Allowed outbound destination IPs
+allowed_outbound_ips:
+  - 192.168.1.100
+  - 93.184.216.34
+  - 216.239.35.4
+
+# Allowed destination ports
+allowed_ports:
+  - 443
+  - 8883
+  - 123
+
+# Max concurrent TCP connections per device
+max_concurrent_connections: 5
+
+# How often to poll connections (seconds)
+poll_interval_seconds: 2
